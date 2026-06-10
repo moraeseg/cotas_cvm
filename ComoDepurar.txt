@@ -1,0 +1,13 @@
+Para Ativar o modo de debug do vscode:
+1 - Clicar no menu executar/iniciar depuração (f5)
+2 - Selecione "Python File - Debug the currently active Python file
+3 - Note que abrirá uma aba do lado esquerdo "Executar e Depurar"
+4 - Antes de executar a depuração vamos selecionar BREAK POINTS
+5 - Passe o mouse nos números das linhas e observe que aparecerá um sinal vermelho ofuscado
+6 - Clicar nas linhas que deseja depurar (break-points)
+7 - E então clicar em "EXECUTAR E DEPURAR"
+8 - Note o menu de controle que aparece na parte superior direita do vscode. 
+9 - Observe:
+    1. Play, Next, Return, Avançar, STOP
+    2. O menu (lado esquerdo) variáveis. Expanda as variáveis e acompanhe o Debug.   
+"""
