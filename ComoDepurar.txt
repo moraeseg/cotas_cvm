@@ -11,3 +11,5 @@ Para Ativar o modo de debug do vscode:
     1. Play, Next, Return, Avançar, STOP
     2. O menu (lado esquerdo) variáveis. Expanda as variáveis e acompanhe o Debug.   
 """
+
+
